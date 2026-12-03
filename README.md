@@ -1,132 +1,128 @@
-<h1 align="center">🔥 Felipe Costa</h1>
-
 <p align="center">
-Dev Jr (Backend/Data) • Python & Java • Automação • Ecommerce • APIs, Bancos de Dados, CI/CD & BI
+  <img src="./assets/header.svg" width="100%" alt="Felipe Costa, Desenvolvedor Backend & Dados Jr." />
 </p>
 
----
+<p align="center">
+  <a href="https://www.linkedin.com/in/felipe-augusto-gon%C3%A7alves-da-costa-236462183/"><img src="https://img.shields.io/badge/LinkedIn-Felipe%20Costa-0A66C2?style=for-the-badge&labelColor=0b1220" alt="LinkedIn" /></a>
+  <a href="mailto:felipeagcosta@hotmail.com"><img src="https://img.shields.io/badge/E--mail-Enviar%20mensagem-2dd4bf?style=for-the-badge&labelColor=0b1220" alt="E-mail" /></a>
+</p>
 
-## 👋 Sobre mim
+## Sobre mim
 
-Sou estudante de Ciência da Computação (7º período) e estou iniciando minha carreira como dev com foco em **backend e dados**.  
-Gosto de estar perto do código, entender o problema de negócio e transformar isso em solução funcionando de ponta a ponta.
+Sou formado em Ciência da Computação pela Universidade Positivo e trabalho com **desenvolvimento backend e dados**: modelo o banco, construo a API, escrevo os testes e coloco em produção.
 
-Hoje trabalho principalmente com:
+O que mais gosto é da parte que fica por trás da tela: regras de negócio e de acesso no próprio banco, integrações com APIs externas, concorrência e pipelines de CI no GitHub Actions. Há mais de 3 anos também atuo em suporte técnico e operações de produtos digitais na NH Distribuição, o que me deu prática em entender o problema do usuário antes de escrever código.
 
-- **Backend / APIs:** Python (FastAPI, Streamlit), Java Web (Servlets/JSP)
-- **Bancos de dados:** PostgreSQL, MySQL, SQLAlchemy, Redis
-- **Dados / BI:** Pandas, Power BI
-- **DevOps:** Docker, Docker Compose, GitHub Actions, CI/CD
-- **Integrações:** Amazon SP-API / PA-API, eBay Browse API
+```python
+class FelipeCosta:
+    cargo = "Desenvolvedor Backend & Dados Jr."
+    formacao = "Ciência da Computação · Universidade Positivo (2026)"
+    local = "Araucária/PR · região de Curitiba"
+    backend = ["Python", "FastAPI", "SQLAlchemy", "Node.js", "TypeScript"]
+    dados = ["SQL", "PostgreSQL", "PL/pgSQL", "Supabase", "Power BI", "DAX"]
+    qualidade = ["pytest", "pgTAP", "Playwright", "GitHub Actions", "Docker"]
+    idiomas = {"inglês": "avançado (leitura técnica)", "espanhol": "intermediário"}
+```
 
----
+## Stack
 
-## 🛠️ Tecnologias que uso no dia a dia
+<table>
+  <tr>
+    <th align="center">Backend</th>
+    <th align="center">Bancos de dados</th>
+    <th align="center">Front, DevOps e testes</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://skillicons.dev/icons?i=py,fastapi,nodejs,ts,java&perline=5" alt="Python, FastAPI, Node.js, TypeScript, Java" /></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=postgres,supabase,mysql,sqlite&perline=4" alt="PostgreSQL, Supabase, MySQL, SQLite" /></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=nextjs,react,docker,githubactions,vitest,git&perline=6" alt="Next.js, React, Docker, GitHub Actions, Vitest, Git" /></td>
+  </tr>
+</table>
 
-### 💻 Programação & Backend
+<p align="center">
+  <img src="https://img.shields.io/badge/SQLAlchemy-0b1220?style=flat-square" alt="SQLAlchemy" />
+  <img src="https://img.shields.io/badge/Alembic-0b1220?style=flat-square" alt="Alembic" />
+  <img src="https://img.shields.io/badge/Pydantic-0b1220?style=flat-square" alt="Pydantic" />
+  <img src="https://img.shields.io/badge/pytest-0b1220?style=flat-square" alt="pytest" />
+  <img src="https://img.shields.io/badge/PL%2FpgSQL-0b1220?style=flat-square" alt="PL/pgSQL" />
+  <img src="https://img.shields.io/badge/RLS-0b1220?style=flat-square" alt="RLS" />
+  <img src="https://img.shields.io/badge/pgTAP-0b1220?style=flat-square" alt="pgTAP" />
+  <img src="https://img.shields.io/badge/Playwright-0b1220?style=flat-square" alt="Playwright" />
+  <img src="https://img.shields.io/badge/Power%20BI-0b1220?style=flat-square" alt="Power BI" />
+  <img src="https://img.shields.io/badge/DAX-0b1220?style=flat-square" alt="DAX" />
+  <img src="https://img.shields.io/badge/Pandas-0b1220?style=flat-square" alt="Pandas" />
+</p>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+## Projetos em destaque
 
-### 🗄️ Bancos de dados & Cache
+### Open Finance Dashboard · [repositório](https://github.com/FelipeAGCosta/open-finance-dashboard)
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+<a href="https://github.com/FelipeAGCosta/open-finance-dashboard">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FelipeAGCosta/open-finance-dashboard/main/docs/images/visao-geral-escuro.png" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/FelipeAGCosta/open-finance-dashboard/main/docs/images/visao-geral-claro.png" />
+    <img src="https://raw.githubusercontent.com/FelipeAGCosta/open-finance-dashboard/main/docs/images/visao-geral-escuro.png" width="100%" alt="Open Finance Dashboard, tela de visão geral com dados fictícios do modo demonstração" />
+  </picture>
+</a>
 
-### 📊 Dados & BI
+Painel financeiro pessoal que roda só no computador do usuário. Sincroniza conta, cartão e investimentos pela API da **Pluggy** (Open Finance) de forma incremental e idempotente, classifica cada transação com regras em camadas e calcula a rentabilidade da carteira por **TWR e XIRR** comparada ao CDI e ao IPCA.
 
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=Power%20BI&logoColor=black)
+- **Backend:** Python 3.12, FastAPI, SQLAlchemy 2 e Alembic, com SQLite local; a sincronização grava tudo numa única transação.
+- **Frontend:** React 19 e TypeScript strict, com tema claro/escuro e modo privacidade.
+- **Qualidade:** mais de 270 testes (pytest e Vitest) só com dados sintéticos, ruff, ESLint e CI no GitHub Actions.
 
-### ☁️ DevOps & Cloud
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="./assets/minerecom.svg" width="100%" alt="MinerEcom: coletores, API Node.js e PostgreSQL" />
+      <h3>MinerEcom</h3>
+      <p>SaaS em produção, desenvolvido em dupla, que reúne produtos da <b>Amazon US</b> e do <b>eBay US</b> num catálogo único em PostgreSQL, com busca, comparação de ofertas e histórico de preço.</p>
+      <ul>
+        <li>Jobs de coleta distribuídos com <code>FOR UPDATE SKIP LOCKED</code>, lease e heartbeat.</li>
+        <li>UPSERT idempotente, índices únicos parciais e 119 migrações versionadas.</li>
+        <li>Node.js/Express, React, TypeScript, extensão Chrome, Docker e +2.500 testes no CI.</li>
+      </ul>
+      <sub>Código privado. Sucessor da <a href="https://github.com/FelipeAGCosta/Miner-Ecom">v1 em Python + Streamlit</a>.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <img src="./assets/agenda.svg" width="100%" alt="Agenda: Next.js, PostgreSQL com RLS e API de prescrição" />
+      <h3>Agenda e prescrições digitais</h3>
+      <p>Sistema em uso por um consultório odontológico (cliente real): agenda pessoal e compartilhada com permissões, recados e prescrições digitais integradas a uma API externa.</p>
+      <ul>
+        <li>Autorização no próprio banco: controle de acesso por linha (<b>RLS</b>) e funções <b>PL/pgSQL</b>.</li>
+        <li>Gravação transacional com controle de concorrência otimista.</li>
+        <li>Testes de banco com <b>pgTAP</b>, E2E com <b>Playwright</b> e CI no GitHub Actions.</li>
+      </ul>
+      <sub>Next.js, TypeScript e Supabase. Código privado do cliente.</sub>
+    </td>
+  </tr>
+</table>
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Docker Compose](https://img.shields.io/badge/Docker%20Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Render](https://img.shields.io/badge/Render-00979D?style=for-the-badge&logo=render&logoColor=white)
+### Mais projetos
 
-### 🧰 Ferramentas
+| Projeto | O que é | Stack |
+|---|---|---|
+| [API de Pedidos com CI/CD](https://github.com/FelipeAGCosta/CI-CD-Fastapi-Demo) | API REST de pedidos com testes, lint como quality gate, migrações e deploy no Render | FastAPI · PostgreSQL · SQLAlchemy · Alembic · pytest · Docker · GitHub Actions |
+| [Dashboard de Vendas](https://github.com/FelipeAGCosta/Dashboard-Vendas-Powerbi-Postgres) | Dataset do Kaggle carregado no PostgreSQL, modelado em views SQL e analisado no Power BI | PostgreSQL · SQL · Docker Compose · Power BI · DAX |
+| [Catálogo de Mídias](https://github.com/FelipeAGCosta/Catalogo-Midias) | Projeto acadêmico: CRUD com filtros e paginação no padrão MVC | Java · Servlets/JSP · JDBC · MySQL · Maven · Tomcat |
+| [Miner-Ecom v1](https://github.com/FelipeAGCosta/Miner-Ecom) | Primeira versão do MinerEcom: mineração de produtos Amazon ↔ eBay | Python · Streamlit · MySQL · Redis · eBay Browse API · Amazon SP-API |
 
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-4D4D4D?style=for-the-badge&logo=windows-terminal&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
+Também desenvolvi o site e uma ficha de anamnese digital para o mesmo consultório (Astro e TypeScript): o PDF assinado é gerado no navegador, sem enviar dados de saúde a um servidor.
 
----
+## Atividade no GitHub
 
-## 📂 Projetos em destaque
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FelipeAGCosta/FelipeAGCosta/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/FelipeAGCosta/FelipeAGCosta/output/github-snake.svg" />
+    <img src="https://raw.githubusercontent.com/FelipeAGCosta/FelipeAGCosta/output/github-snake-dark.svg" width="100%" alt="Animação da cobrinha percorrendo o gráfico de contribuições" />
+  </picture>
+</p>
 
-### 🛒 MinerEcom – Minerador de produtos Amazon ↔ eBay  
-[🔗 Repositório](https://github.com/FelipeAGCosta/miner-ecom)
+## Contato
 
-Aplicação web em **Python + Streamlit** para pesquisa e análise de oportunidades de arbitragem entre **eBay** e **Amazon.com**.  
-O usuário define filtros avançados (categoria, faixa de preço, condição, estoque mínimo, tipo de oferta na Amazon, vendas mensais estimadas etc.) e o sistema:
+E-mail: **felipeagcosta@hotmail.com** · LinkedIn: [Felipe Augusto Gonçalves da Costa](https://www.linkedin.com/in/felipe-augusto-gon%C3%A7alves-da-costa-236462183/)
 
-- minera produtos na **Amazon** e enriquece com preço, vendas mensais estimadas, BSR, marca, GTIN e demais atributos;
-- cruza com a **eBay Browse API** para encontrar o mesmo produto via GTIN/ASIN/título;
-- estima demanda usando **BSR (Best Sellers Rank)** e uma heurística de vendas aproximadas no último mês;
-- retorna apenas itens que atendem simultaneamente aos filtros de eBay e Amazon, prontos para análise de arbitragem.
-
-**Stack:** Python · Streamlit · MySQL · SQLAlchemy · Pandas · Redis · Docker · eBay Browse API · Amazon Selling Partner API (SP-API) · AWS IAM · OAuth2/LWA · Assinatura AWS SigV4
-
----
-
-### 🔁 API com CI/CD – FastAPI + Docker + GitHub Actions + Postgres  
-[🔗 Repositório](https://github.com/FelipeAGCosta/CI-CD-Fastapi-Demo)
-
-Mini-projeto para treinar **pipeline de CI/CD** na prática:
-
-- API REST em **FastAPI** com CRUD de pedidos (POST/GET/PATCH/DELETE) e documentação automática (Swagger/OpenAPI).
-- Testes automatizados com **pytest** + relatório de cobertura (**pytest-cov**).
-- Lint / quality gate com **ruff** (falha a pipeline se não estiver ok).
-- Banco de dados **PostgreSQL** com **SQLAlchemy + Alembic** (ORM + migrations).
-- Container Docker com build reproduzível.
-- Pipeline de **GitHub Actions** rodando a cada push/PR (instala dependências, roda testes, builda a imagem).
-- Deploy em produção no **Render**, com variáveis de ambiente e Postgres gerenciado.
-
----
-
-### 📊 Dashboard de Vendas – Kaggle → PostgreSQL → Power BI  
-[🔗 Repositório](https://github.com/FelipeAGCosta/Dashboard-Vendas-Powerbi-Postgres)
-
-Projeto de Analytics/BI usando o dataset **Online Retail (Kaggle)**:
-
-- CSV do Kaggle carregado em um banco **PostgreSQL 16** (via Docker Compose).
-- Modelagem da camada de dados com SQL (schema, tabelas e views de apoio).
-- Views específicas para consumo no BI (ex.: `fato_vendas`, `vendas_validas`, `resumo_qualidade_dados`).
-- Conexão direta do **Power BI** no Postgres.
-
-Dashboard com:
-
-- **KPIs:** faturamento total, número de pedidos, clientes únicos, ticket médio;
-- **Gráficos:** faturamento por mês, top 10 países por faturamento, top 10 produtos;
-- **Filtros:** por período e país;
-- **Qualidade de dados:** cards com taxa de registros descartados/cancelamentos.
-
-**Stack:** PostgreSQL · Docker/Docker Compose · SQL · Power BI · DAX
-
----
-
-### 🎬 Catálogo de Mídias – Java Web (Projeto acadêmico)  
-[🔗 Repositório](https://github.com/FelipeAGCosta/Catalogo-Midias)
-
-Projeto acadêmico em **Java Web** para cadastro e gerenciamento de mídias (filmes/séries/livros):
-
-- CRUD completo com listagem, filtros e paginação.
-- Implementação com **Servlets + JSP/JSTL**, padrão MVC simples.
-- Acesso a dados com **JDBC** e `PreparedStatement`.
-- Banco de dados **MySQL**, build com **Maven** e deploy em **Tomcat**.
-
----
-
-## 📫 Contato
-
-- 💼 LinkedIn: [Felipe Augusto Gonçalves da Costa](https://www.linkedin.com/in/felipe-augusto-gonçalves-da-costa-236462183/)
-- 📧 E-mail: **felipeagcosta@hotmail.com**
+<p align="center">
+  <img src="./assets/footer.svg" width="100%" alt="" />
+</p>
