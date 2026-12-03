@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="t d">
+  <title id="t">Felipe Costa</title>
+  <desc id="d">Desenvolvedor Backend e Dados Jr. Python, FastAPI, Node.js, TypeScript, PostgreSQL e Power BI.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#0f2135"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.8" cy="0.45" r="0.6">
+      <stop offset="0" stop-color="#2dd4bf" stop-opacity="0.16"/><stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#22324a"/>
+    </pattern>
+    <clipPath id="card"><rect width="1200" height="330" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="1200" height="330" fill="url(#bg)"/>
+    <rect width="1200" height="330" fill="url(#dots)" opacity="0.55"/>
+    <rect width="1200" height="330" fill="url(#glow)"/>
+  </g>
+  <rect x="0.75" y="0.75" width="1198.5" height="328.5" rx="22" fill="none" stroke="#24344d" stroke-width="1.5"/>
+
+  <text x="64" y="72" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="16" fill="#7d8da3"><tspan fill="#2dd4bf">felipe@costa</tspan>:~$ whoami</text>
+  <text x="62" y="140" font-family="'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="62" font-weight="700" fill="#f0f6fc" letter-spacing="-1">Felipe Costa</text>
+  <text x="64" y="184" font-family="'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="25" fill="#a9b8cc">Desenvolvedor Backend &amp; Dados Jr.</text>
+  <text x="64" y="240" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" fill="#7d8da3">&gt;</text>
+    <clipPath id="type0"><rect x="92" y="218" width="0" height="32">
+      <animate attributeName="width" dur="16.0s" begin="0.00s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.0000;0.0034;0.0067;0.0101;0.0135;0.0168;0.0202;0.0236;0.0269;0.0303;0.0337;0.0370;0.0404;0.0437;0.0471;0.0505;0.0538;0.0572;0.0606;0.0639;0.0673;0.0707;0.0740;0.0774;0.0808;0.0841;0.0875;0.2375;1.0000" values="0.0;13.2;26.4;39.6;52.8;66.0;79.2;92.4;105.6;118.8;132.0;145.2;158.4;171.6;184.8;198.0;211.2;224.4;237.6;250.8;264.0;277.2;290.4;303.6;316.8;330.0;343.2;0.0;0.0"/>
+    </rect></clipPath>
+    <text x="92" y="240" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" fill="#2dd4bf" textLength="343.2" lengthAdjust="spacingAndGlyphs" clip-path="url(#type0)">APIs em Python com FastAPI</text>
+    <rect x="-100" y="220" width="3" height="26" fill="#2dd4bf">
+      <animate attributeName="x" dur="16.0s" begin="0.00s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.0000;0.0034;0.0067;0.0101;0.0135;0.0168;0.0202;0.0236;0.0269;0.0303;0.0337;0.0370;0.0404;0.0437;0.0471;0.0505;0.0538;0.0572;0.0606;0.0639;0.0673;0.0707;0.0740;0.0774;0.0808;0.0841;0.0875;0.2375;1.0000" values="92.0;105.2;118.4;131.6;144.8;158.0;171.2;184.4;197.6;210.8;224.0;237.2;250.4;263.6;276.8;290.0;303.2;316.4;329.6;342.8;356.0;369.2;382.4;395.6;408.8;422.0;435.2;-100;-100"/>
+      <animate attributeName="opacity" values="1;0;1" dur="0.9s" calcMode="discrete" repeatCount="indefinite"/>
+    </rect>
+    <clipPath id="type1"><rect x="92" y="218" width="0" height="32">
+      <animate attributeName="width" dur="16.0s" begin="4.00s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.0000;0.0027;0.0055;0.0082;0.0109;0.0137;0.0164;0.0191;0.0219;0.0246;0.0273;0.0301;0.0328;0.0355;0.0383;0.0410;0.0437;0.0465;0.0492;0.0520;0.0547;0.0574;0.0602;0.0629;0.0656;0.0684;0.0711;0.0738;0.0766;0.0793;0.0820;0.0848;0.0875;0.2375;1.0000" values="0.0;13.2;26.4;39.6;52.8;66.0;79.2;92.4;105.6;118.8;132.0;145.2;158.4;171.6;184.8;198.0;211.2;224.4;237.6;250.8;264.0;277.2;290.4;303.6;316.8;330.0;343.2;356.4;369.6;382.8;396.0;409.2;422.4;0.0;0.0"/>
+    </rect></clipPath>
+    <text x="92" y="240" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" fill="#60a5fa" textLength="422.4" lengthAdjust="spacingAndGlyphs" clip-path="url(#type1)">Node.js e TypeScript em produção</text>
+    <rect x="-100" y="220" width="3" height="26" fill="#60a5fa">
+      <animate attributeName="x" dur="16.0s" begin="4.00s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.0000;0.0027;0.0055;0.0082;0.0109;0.0137;0.0164;0.0191;0.0219;0.0246;0.0273;0.0301;0.0328;0.0355;0.0383;0.0410;0.0437;0.0465;0.0492;0.0520;0.0547;0.0574;0.0602;0.0629;0.0656;0.0684;0.0711;0.0738;0.0766;0.0793;0.0820;0.0848;0.0875;0.2375;1.0000" values="92.0;105.2;118.4;131.6;144.8;158.0;171.2;184.4;197.6;210.8;224.0;237.2;250.4;263.6;276.8;290.0;303.2;316.4;329.6;342.8;356.0;369.2;382.4;395.6;408.8;422.0;435.2;448.4;461.6;474.8;488.0;501.2;514.4;-100;-100"/>
+      <animate attributeName="opacity" values="1;0;1" dur="0.9s" calcMode="discrete" repeatCount="indefinite"/>
+    </rect>
+    <clipPath id="type2"><rect x="92" y="218" width="0" height="32">
+      <animate attributeName="width" dur="16.0s" begin="8.00s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.0000;0.0027;0.0053;0.0080;0.0106;0.0133;0.0159;0.0186;0.0212;0.0239;0.0265;0.0292;0.0318;0.0345;0.0371;0.0398;0.0424;0.0451;0.0477;0.0504;0.0530;0.0557;0.0583;0.0610;0.0636;0.0663;0.0689;0.0716;0.0742;0.0769;0.0795;0.0822;0.0848;0.0875;0.2375;1.0000" values="0.0;13.2;26.4;39.6;52.8;66.0;79.2;92.4;105.6;118.8;132.0;145.2;158.4;171.6;184.8;198.0;211.2;224.4;237.6;250.8;264.0;277.2;290.4;303.6;316.8;330.0;343.2;356.4;369.6;382.8;396.0;409.2;422.4;435.6;0.0;0.0"/>
+    </rect></clipPath>
+    <text x="92" y="240" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" fill="#2dd4bf" textLength="435.6" lengthAdjust="spacingAndGlyphs" clip-path="url(#type2)">PostgreSQL: RLS, PL/pgSQL e pgTAP</text>
+    <rect x="-100" y="220" width="3" height="26" fill="#2dd4bf">
+      <animate attributeName="x" dur="16.0s" begin="8.00s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.0000;0.0027;0.0053;0.0080;0.0106;0.0133;0.0159;0.0186;0.0212;0.0239;0.0265;0.0292;0.0318;0.0345;0.0371;0.0398;0.0424;0.0451;0.0477;0.0504;0.0530;0.0557;0.0583;0.0610;0.0636;0.0663;0.0689;0.0716;0.0742;0.0769;0.0795;0.0822;0.0848;0.0875;0.2375;1.0000" values="92.0;105.2;118.4;131.6;144.8;158.0;171.2;184.4;197.6;210.8;224.0;237.2;250.4;263.6;276.8;290.0;303.2;316.4;329.6;342.8;356.0;369.2;382.4;395.6;408.8;422.0;435.2;448.4;461.6;474.8;488.0;501.2;514.4;527.6;-100;-100"/>
+      <animate attributeName="opacity" values="1;0;1" dur="0.9s" calcMode="discrete" repeatCount="indefinite"/>
+    </rect>
+    <clipPath id="type3"><rect x="92" y="218" width="0" height="32">
+      <animate attributeName="width" dur="16.0s" begin="12.00s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.0000;0.0024;0.0047;0.0071;0.0095;0.0118;0.0142;0.0166;0.0189;0.0213;0.0236;0.0260;0.0284;0.0307;0.0331;0.0355;0.0378;0.0402;0.0426;0.0449;0.0473;0.0497;0.0520;0.0544;0.0568;0.0591;0.0615;0.0639;0.0662;0.0686;0.0709;0.0733;0.0757;0.0780;0.0804;0.0828;0.0851;0.0875;0.2375;1.0000" values="0.0;13.2;26.4;39.6;52.8;66.0;79.2;92.4;105.6;118.8;132.0;145.2;158.4;171.6;184.8;198.0;211.2;224.4;237.6;250.8;264.0;277.2;290.4;303.6;316.8;330.0;343.2;356.4;369.6;382.8;396.0;409.2;422.4;435.6;448.8;462.0;475.2;488.4;0.0;0.0"/>
+    </rect></clipPath>
+    <text x="92" y="240" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" fill="#fbbf24" textLength="488.4" lengthAdjust="spacingAndGlyphs" clip-path="url(#type3)">SQL e Power BI para decidir com dados</text>
+    <rect x="-100" y="220" width="3" height="26" fill="#fbbf24">
+      <animate attributeName="x" dur="16.0s" begin="12.00s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.0000;0.0024;0.0047;0.0071;0.0095;0.0118;0.0142;0.0166;0.0189;0.0213;0.0236;0.0260;0.0284;0.0307;0.0331;0.0355;0.0378;0.0402;0.0426;0.0449;0.0473;0.0497;0.0520;0.0544;0.0568;0.0591;0.0615;0.0639;0.0662;0.0686;0.0709;0.0733;0.0757;0.0780;0.0804;0.0828;0.0851;0.0875;0.2375;1.0000" values="92.0;105.2;118.4;131.6;144.8;158.0;171.2;184.4;197.6;210.8;224.0;237.2;250.4;263.6;276.8;290.0;303.2;316.4;329.6;342.8;356.0;369.2;382.4;395.6;408.8;422.0;435.2;448.4;461.6;474.8;488.0;501.2;514.4;527.6;540.8;554.0;567.2;580.4;-100;-100"/>
+      <animate attributeName="opacity" values="1;0;1" dur="0.9s" calcMode="discrete" repeatCount="indefinite"/>
+    </rect>
+  <text x="64" y="292" font-family="'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" fill="#7d8da3">Formado em Ciência da Computação  ·  Araucária/PR, região de Curitiba</text>
+
+  <g>
+    <g>
+      <path d="M742.0,128 L742.0,192 A38.0,10.857142857142858 0 0 0 818.0,192 L818.0,128" fill="#0e1a2b" stroke="#2dd4bf" stroke-width="2.2"/>
+      <path d="M742.0,149.33333333333334 A38.0,10.857142857142858 0 0 0 818.0,149.33333333333334" fill="none" stroke="#2dd4bf" stroke-width="1.4" opacity="0.55"/>
+      <path d="M742.0,170.66666666666666 A38.0,10.857142857142858 0 0 0 818.0,170.66666666666666" fill="none" stroke="#2dd4bf" stroke-width="1.4" opacity="0.55"/>
+      <ellipse cx="780" cy="128" rx="38.0" ry="10.857142857142858" fill="#13233a" stroke="#2dd4bf" stroke-width="2.2"/>
+      <circle cx="809.0" cy="158.33333333333334" r="2.6" fill="#2dd4bf">
+        <animate attributeName="opacity" values="1;0.2;1" dur="1.6s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+    <text x="780" y="236" text-anchor="middle" font-family="'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#f0f6fc">PostgreSQL</text>
+    <text x="780" y="256" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="12" fill="#7d8da3">SQL · PL/pgSQL</text>
+    
+    <line x1="826" y1="162" x2="886" y2="162" stroke="#2dd4bf" stroke-width="2" stroke-dasharray="5 6" opacity="0.55">
+      <animate attributeName="stroke-dashoffset" from="22" to="0" dur="1s" repeatCount="indefinite"/>
+    </line>
+    <circle r="4" fill="#2dd4bf">
+      <animateMotion path="M826,162 L886,162" dur="1.8s" begin="0s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="1.8s" begin="0s" repeatCount="indefinite"/>
+    </circle>
+
+    <circle cx="934" cy="162" r="44" fill="none" stroke="#60a5fa" stroke-opacity="0.35">
+      <animate attributeName="r" values="40;54;40" dur="3s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-opacity" values="0.45;0;0.45" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <rect x="890" y="124" width="88" height="76" rx="14" fill="#0e1a2b" stroke="#60a5fa" stroke-width="2.2"/>
+    <text x="934" y="169" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="19" font-weight="700" fill="#60a5fa">{ API }</text>
+    <text x="934" y="236" text-anchor="middle" font-family="'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#f0f6fc">APIs REST</text>
+    <text x="934" y="256" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="12" fill="#7d8da3">FastAPI · Node.js</text>
+    
+    <line x1="982" y1="162" x2="1044" y2="162" stroke="#60a5fa" stroke-width="2" stroke-dasharray="5 6" opacity="0.55">
+      <animate attributeName="stroke-dashoffset" from="22" to="0" dur="1s" repeatCount="indefinite"/>
+    </line>
+    <circle r="4" fill="#60a5fa">
+      <animateMotion path="M982,162 L1044,162" dur="1.8s" begin="0.9s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="1.8s" begin="0.9s" repeatCount="indefinite"/>
+    </circle>
+
+    <rect x="1048" y="124" width="96" height="76" rx="14" fill="#0e1a2b" stroke="#fbbf24" stroke-width="2.2"/>
+      <rect x="1063" y="173" width="11" height="18" rx="2" fill="#fbbf24" opacity="0.55">
+        <animate attributeName="height" values="18;34;18" dur="2.4s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="173;157;173" dur="2.4s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="1080" y="161" width="11" height="30" rx="2" fill="#fbbf24" opacity="0.67">
+        <animate attributeName="height" values="30;14;30" dur="2.7s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="161;177;161" dur="2.7s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="1097" y="169" width="11" height="22" rx="2" fill="#fbbf24" opacity="0.79">
+        <animate attributeName="height" values="22;40;22" dur="3.0s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="169;151;169" dur="3.0s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="1114" y="155" width="11" height="36" rx="2" fill="#fbbf24" opacity="0.91">
+        <animate attributeName="height" values="36;24;36" dur="3.3s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="155;167;155" dur="3.3s" repeatCount="indefinite"/>
+      </rect>
+    <line x1="1058" y1="191.5" x2="1134" y2="191.5" stroke="#fbbf24" stroke-opacity="0.5"/>
+    <text x="1096" y="236" text-anchor="middle" font-family="'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#f0f6fc">Dados e BI</text>
+    <text x="1096" y="256" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="12" fill="#7d8da3">Power BI · DAX</text>
+  </g>
+</svg>

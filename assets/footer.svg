@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="110" viewBox="0 0 1200 110" role="img" aria-label="Rodapé">
+  <defs>
+    <linearGradient id="fg" x1="0" x2="1">
+      <stop offset="0" stop-color="#2dd4bf"/><stop offset="0.55" stop-color="#60a5fa"/><stop offset="1" stop-color="#fbbf24"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#fg)" opacity="0.18">
+    <animate attributeName="d" dur="9s" repeatCount="indefinite"
+      values="M0,60 C200,20 400,100 600,60 C800,20 1000,100 1200,60 L1200,110 L0,110 Z;
+              M0,60 C200,100 400,20 600,60 C800,100 1000,20 1200,60 L1200,110 L0,110 Z;
+              M0,60 C200,20 400,100 600,60 C800,20 1000,100 1200,60 L1200,110 L0,110 Z"/>
+  </path>
+  <path fill="url(#fg)" opacity="0.35">
+    <animate attributeName="d" dur="7s" repeatCount="indefinite"
+      values="M0,80 C300,50 500,110 800,80 C1000,60 1100,95 1200,80 L1200,110 L0,110 Z;
+              M0,80 C300,105 500,55 800,80 C1000,100 1100,60 1200,80 L1200,110 L0,110 Z;
+              M0,80 C300,50 500,110 800,80 C1000,60 1100,95 1200,80 L1200,110 L0,110 Z"/>
+  </path>
+</svg>
